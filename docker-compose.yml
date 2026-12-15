@@ -1,0 +1,5 @@
+services:
+  motormaster-tests:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
