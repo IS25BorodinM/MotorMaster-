@@ -1,0 +1,45 @@
+{
+  "info": {
+    "name": "MotorMaster API checks (SQL examples)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Коллекция-памятка SQL-проверок. В проекте пока нет HTTP API; запросы нужно адаптировать при добавлении API."
+  },
+  "item": [
+    {
+      "name": "Проверка прайса (SQLite)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/price",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "price"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Проверка заказов (SQLite)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "orders"
+          ]
+        }
+      }
+    }
+  ]
+}
