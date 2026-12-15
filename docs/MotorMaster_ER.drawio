@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-15T12:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="motormaster-er-01" name="ER-диаграмма">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="heading" value="&lt;div style=&quot;font-family:Arial;font-size:24px;font-weight:bold;color:#17324D;&quot;&gt;ER-диаграмма базы данных «МоторМастер»&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="25" width="1100" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="subheading" value="&lt;div style=&quot;font-family:Arial;font-size:13px;color:#526575;&quot;&gt;Реляционная схема SQLite • нотация Crow’s Foot • по структуре Database.cs&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="65" width="1100" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="customers" value="&lt;div style=&quot;font-family:Arial;font-size:15px;font-weight:bold;color:#ffffff;background:#17324D;padding:10px 12px;&quot;&gt;CUSTOMERS&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;  Id : INTEGER&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;FullName : TEXT NOT NULL&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;Phone : TEXT NOT NULL &lt;b&gt;UQ&lt;/b&gt;&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#DDF3EE;strokeColor=#54718A;strokeWidth=1.5;align=left;verticalAlign=top;spacing=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="145" width="280" height="113" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicles" value="&lt;div style=&quot;font-family:Arial;font-size:15px;font-weight:bold;color:#ffffff;background:#17324D;padding:10px 12px;&quot;&gt;VEHICLES&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;  Id : INTEGER&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;  CustomerId : INTEGER&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;MakeModel : TEXT NOT NULL&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;PlateNumber : TEXT NOT NULL &lt;b&gt;UQ&lt;/b&gt;&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#DDF3EE;strokeColor=#54718A;strokeWidth=1.5;align=left;verticalAlign=top;spacing=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="135" width="300" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="workorders" value="&lt;div style=&quot;font-family:Arial;font-size:15px;font-weight:bold;color:#ffffff;background:#17324D;padding:10px 12px;&quot;&gt;WORKORDERS&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;  Id : INTEGER&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;  CustomerId : INTEGER&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;  VehicleId : INTEGER&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;Priority : TEXT NOT NULL&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;Status : TEXT NOT NULL&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;CreatedAt : TEXT NOT NULL&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#DDF3EE;strokeColor=#54718A;strokeWidth=1.5;align=left;verticalAlign=top;spacing=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="400" width="320" height="194" as="geometry"/>
+        </mxCell>
+        <mxCell id="serviceworks" value="&lt;div style=&quot;font-family:Arial;font-size:15px;font-weight:bold;color:#ffffff;background:#17324D;padding:10px 12px;&quot;&gt;SERVICEWORKS&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;  Id : INTEGER&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;Name : TEXT NOT NULL &lt;b&gt;UQ&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;Price : REAL NOT NULL&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;NormHours : REAL NOT NULL&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFF1D6;strokeColor=#54718A;strokeWidth=1.5;align=left;verticalAlign=top;spacing=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="405" width="280" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="workorderparts" value="&lt;div style=&quot;font-family:Arial;font-size:15px;font-weight:bold;color:#ffffff;background:#17324D;padding:10px 12px;&quot;&gt;WORKORDERPARTS&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;&lt;b&gt;PK, FK&lt;/b&gt;  WorkOrderId : INTEGER&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;&lt;b&gt;PK, FK&lt;/b&gt;  PartId : INTEGER&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;Quantity : INTEGER NOT NULL&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F4F7FA;strokeColor=#54718A;strokeWidth=1.5;align=left;verticalAlign=top;spacing=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="930" y="410" width="320" height="113" as="geometry"/>
+        </mxCell>
+        <mxCell id="parts" value="&lt;div style=&quot;font-family:Arial;font-size:15px;font-weight:bold;color:#ffffff;background:#17324D;padding:10px 12px;&quot;&gt;PARTS&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;  Id : INTEGER&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;Name : TEXT NOT NULL &lt;b&gt;UQ&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;Stock : INTEGER NOT NULL&lt;/div&gt;&lt;div style=&quot;padding:3px 9px;border-top:1px solid #e4eaf0;font-family:Arial;font-size:13px;color:#1D2A35;&quot;&gt;Reserved : INTEGER NOT NULL&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#DDF3EE;strokeColor=#54718A;strokeWidth=1.5;align=left;verticalAlign=top;spacing=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="410" width="280" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel_customer_vehicle" value="владеет / относится к" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52728C;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontFamily=Arial;fontSize=12;fontColor=#31485A;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="customers" target="vehicles">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="230"/>
+              <mxPoint x="405" y="225"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_customer_order" value="оформляет" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52728C;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontFamily=Arial;fontSize=12;fontColor=#31485A;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.8;entryX=0;entryY=0.35;" edge="1" parent="1" source="customers" target="workorders">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="300"/>
+              <mxPoint x="405" y="480"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_vehicle_order" value="обслуживается по" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52728C;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontFamily=Arial;fontSize=12;fontColor=#31485A;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="vehicles" target="workorders">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="330"/>
+              <mxPoint x="620" y="365"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_order_orderparts" value="содержит" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52728C;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontFamily=Arial;fontSize=12;fontColor=#31485A;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.55;entryX=0;entryY=0.55;" edge="1" parent="1" source="workorders" target="workorderparts">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="855" y="515"/>
+              <mxPoint x="895" y="515"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_part_orderparts" value="резервируется в" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52728C;strokeWidth=2;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontFamily=Arial;fontSize=12;fontColor=#31485A;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.55;" edge="1" parent="1" source="parts" target="workorderparts">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1305" y="510"/>
+              <mxPoint x="1275" y="510"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" value="&lt;b&gt;Обозначения&lt;/b&gt;&lt;br&gt;&lt;b&gt;PK&lt;/b&gt; — первичный ключ&lt;br&gt;&lt;b&gt;FK&lt;/b&gt; — внешний ключ&lt;br&gt;&lt;b&gt;UQ&lt;/b&gt; — уникальное поле&lt;br&gt;Лапка вороны показывает связь «один ко многим»." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#B7C7D4;dashed=1;align=left;verticalAlign=top;spacing=8;fontFamily=Arial;fontSize=12;fontColor=#304454;" vertex="1" parent="1">
+          <mxGeometry x="80" y="700" width="420" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="business_rules" value="&lt;b&gt;Ограничения и логика БД&lt;/b&gt;&lt;br&gt;• WorkOrderParts имеет составной PK (WorkOrderId, PartId).&lt;br&gt;• Quantity &amp;gt; 0; Stock ≥ 0; 0 ≤ Reserved ≤ Stock.&lt;br&gt;• Триггер TR_WorkOrderPart_Reserve увеличивает Reserved после добавления позиции запчасти и отменяет операцию при нехватке остатка." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#B7C7D4;dashed=1;align=left;verticalAlign=top;spacing=8;fontFamily=Arial;fontSize=12;fontColor=#304454;" vertex="1" parent="1">
+          <mxGeometry x="540" y="700" width="650" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="indexes" value="&lt;b&gt;Индексы&lt;/b&gt;&lt;br&gt;IX_WorkOrders_Status — по Status.&lt;br&gt;IX_Vehicles_PlateNumber — по PlateNumber.&lt;br&gt;&lt;br&gt;&lt;b&gt;Важно:&lt;/b&gt; ServiceWorks — отдельный справочник прайса; в текущей схеме у него нет внешнего ключа к WorkOrders." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#B7C7D4;dashed=1;align=left;verticalAlign=top;spacing=8;fontFamily=Arial;fontSize=12;fontColor=#304454;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="700" width="430" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="&lt;div style=&quot;font-family:Arial;font-size:11px;color:#71808D;&quot;&gt;Источник: MotorMaster/src/MotorMaster/Database.cs (схема CREATE TABLE / FK / индекс / триггер). Диаграмма отражает текущую реализацию проекта.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="80" y="885" width="1580" height="25" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
